@@ -1,0 +1,1 @@
+Jung wenn du Hilfe brauchst dann such sie dir! du armes Kind!
